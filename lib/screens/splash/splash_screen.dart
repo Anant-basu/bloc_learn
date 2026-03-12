@@ -33,7 +33,7 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
     final bool isLoggedIn = AppStorage.isLoggedIn();
 
     // Wait for animation to finish or at least a minimum duration
-    await Future.delayed(const Duration(seconds: 2));
+    await Future.delayed(const Duration(seconds: 3));
 
     if (isLoggedIn) {
       Get.off(() => const HomePage());
